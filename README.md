@@ -1,0 +1,1 @@
+# Hackintosh-EFI-HP-Pavilion-14CE3065TU
